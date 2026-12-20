@@ -1,5 +1,7 @@
 ## v3.7.a | current development version
 ### New / Changed Widgets
+- new dynamic icon "icon.clock2" with circular shape
+- clock.iconclock has got an new parameter "shape" for the clock types: round / rect (default)
 
 ### Other New Features
 
