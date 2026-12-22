@@ -6,6 +6,7 @@
 ### Other New Features
 
 ### Improvements
+- design "night" is used if a previously configered design is not available
 
 ### Updated Libraries
 
